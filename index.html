@@ -64,8 +64,10 @@ footer p{margin:0 0 6px}
 <div class="row"><h3>Login failed</h3><div><p>The server rejected the user name, password or key. Some servers also refuse a second connection from the same user, so close other FTP programs and try again.</p></div></div>
 <div class="row"><h3>Secure connection failed</h3><div><p>The protocol and the port must match what the server offers. SFTP normally uses port 22, FTPES port 21 and FTPS port 990. Edit the connection and try another one, or ask your host which to use.</p></div></div>
 <div class="row"><h3>Server requires TLS session reuse</h3><div><p>Use the server's name instead of its IP address, use SFTP, or ask your host to turn off the requirement.</p></div></div>
-<div class="row"><h3>Unknown server key</h3><div><p>You see this the first time you connect to an SFTP server. Compare the fingerprint with the one from your host or administrator, then choose Trust.</p></div></div>
+<div class="row"><h3>New server</h3><div><p>You see this the first time you connect to an SFTP server. Compare the fingerprint with the one from your host or administrator, then choose Trust.</p></div></div>
 <div class="row"><h3>Server key changed!</h3><div><p>The server may have been reinstalled, but someone could also be intercepting the connection. Ask your host or administrator before you continue.</p></div></div>
+<div class="row"><h3>Certificate not verified</h3><div><p>The server's certificate is self-signed, has expired or is issued for another name. This is common for a NAS or a server at home. Choose Trust only if you know the server. For a web host, use the server name the host gave you.</p></div></div>
+<div class="row"><h3>Server certificate changed!</h3><div><p>The certificate may have been renewed, but someone could also be intercepting the connection. Ask your host or administrator before you continue.</p></div></div>
 <div class="row"><h3>Permission denied</h3><div><p>Your user is not allowed to do that on the server. The app can't change this. Ask your host or administrator for access.</p></div></div>
 <div class="row"><h3>Some names look garbled</h3><div><p>Edit the connection and try another “Name encoding”.</p></div></div>
 <div class="row"><h3>Private key files</h3><div><p>For SFTP you can paste a private key or choose its file. OpenSSH, PEM and PuTTY (.ppk, version 2 or 3) keys work. Choose the private key, not the .pub file.</p></div></div>
@@ -84,7 +86,7 @@ footer p{margin:0 0 6px}
 <p>Send an email to <a href="mailto:LessIsMoreDevelopment@gmail.com">LessIsMoreDevelopment@gmail.com</a>. If you can't connect, first try the same login in FileZilla on a computer, and tell us whether it works there.</p>
 <div class="two">
 <div><h3>Tell us</h3><ul><li>What you did, and the message you saw</li><li>The app version, shown in the app's Settings, and your iOS version</li><li>Whether you use SFTP, FTPES, FTPS or FTP</li></ul><p style="margin-top:14px"><strong>Never send your password or private key.</strong></p></div>
-<div><h3>Send a debug log</h3><ol><li>Open Settings in the app and turn on “Debug log” under Support.</li><li>Do what went wrong once more.</li><li>Tap “Send debug log to support”, choose Mail and send it to the address above.</li><li>Turn the debug log off again.</li></ol><p style="margin-top:14px">The log can contain server addresses, user names and file names. Passwords and keys are left out.</p></div>
+<div><h3>Send a debug log</h3><ol><li>Open Settings in the app and turn on “Debug log” under Support.</li><li>Do what went wrong once more.</li><li>Tap “Send debug log to support”, choose Mail and send it to the address above.</li><li>Turn the debug log off again. The app then deletes it from your device.</li></ol><p style="margin-top:14px">The log can contain server addresses, user names and file names. Passwords and keys are left out.</p></div>
 </div></div></section>
 <section id="privacy"><div class="in">
 <h2>Privacy policy</h2>
